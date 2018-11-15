@@ -1,1 +1,1 @@
-![](images/Java学习路线图.jpg)Welcome to the MyNotes wiki!
+![images](https://github.com/Young-3/MyNotes/blob/master/images/Java.jpg)
